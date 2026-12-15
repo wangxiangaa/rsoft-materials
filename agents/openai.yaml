@@ -1,0 +1,4 @@
+interface:
+  display_name: "RSoft 材料与配色"
+  short_description: "为 RSoft 光栅模型设置命名材料、分层配色和顶点关联，核对光学参数"
+  default_prompt: "使用 $rsoft-materials 检查并完善 RSoft 模型的材料命名、颜色和 Segment 关联。"
